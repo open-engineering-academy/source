@@ -29,7 +29,7 @@ tags:
   - economies-of-scope
 ---
 
-# The Position of the Pico in the Open Engineering Landscape
+# Memo 28: The Position of the Pico in the Open Engineering Landscape
 
 ## 1. Executive Summary
 
