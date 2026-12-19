@@ -20,7 +20,7 @@ tags:
   - reuse
 ---
 
-# System Design by Assembly
+# Memo 30: System Design by Assembly
 
 ## 1. Executive Summary
 
